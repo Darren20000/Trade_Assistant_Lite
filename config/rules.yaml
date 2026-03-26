@@ -1,0 +1,19 @@
+score_rules:
+  buy_score_threshold: 80
+  hold_score_threshold: 70
+  weakening_score_threshold: 65
+
+trade_rules:
+  max_new_positions_per_day: 2
+  first_take_profit_pct: 0.08
+  second_take_profit_pct: 0.12
+
+signal_rules:
+  min_volume_ratio: 1.0
+  max_volume_ratio: 2.5
+  max_intraday_pct_for_buy: 0.04
+  min_intraday_pct_for_buy: -0.01
+  max_5d_return: 0.15
+
+liquidity_rules:
+  min_avg_turnover_20d: 800000000
